@@ -5,12 +5,26 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "msentity-similarity"
 version = "2.1.0"
-description = "Spectrum similarity and .mssim files (Python binding of msentity-similarity)"
+description = "High-performance mass spectrum similarity calculation and spectral library search"
+readme = {file = "README.md", content-type = "text/markdown"}
 license = "MIT"
 requires-python = ">=3.10"
-# Keep the Python binding on the same released msentity version as CMake,
-# Java, and C#. Update these pins together for each compatibility release.
 dependencies = ["msentity==1.2.3", "numpy"]
+keywords = [
+    "mass spectrometry",
+    "metabolomics",
+    "spectral similarity",
+    "cosine similarity",
+    "spectral entropy",
+    "library search",
+    "MS/MS"
+]
+
+[project.urls]
+Homepage = "https://github.com/MotohiroOGAWA/msentity-similarity"
+Documentation = "https://github.com/MotohiroOGAWA/msentity-similarity/tree/main/docs"
+Repository = "https://github.com/MotohiroOGAWA/msentity-similarity"
+Issues = "https://github.com/MotohiroOGAWA/msentity-similarity/issues"
 
 [project.optional-dependencies]
 arrow = ["pyarrow>=14", "pandas"]
@@ -19,5 +33,4 @@ arrow = ["pyarrow>=14", "pandas"]
 packages = ["msentity_similarity"]
 
 [tool.setuptools.package-data]
-# A wheel bundles the C library here.
 msentity_similarity = ["lib/*"]
