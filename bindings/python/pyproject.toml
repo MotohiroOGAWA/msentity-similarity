@@ -4,12 +4,12 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "msentity-similarity"
-version = "2.1.0"
+version = "2.1.1"
 description = "High-performance mass spectrum similarity calculation and spectral library search"
 readme = {file = "README.md", content-type = "text/markdown"}
 license = "MIT"
 requires-python = ">=3.10"
-dependencies = ["msentity==1.2.3", "numpy"]
+dependencies = ["msentity==1.2.4", "numpy"]
 keywords = [
     "mass spectrometry",
     "metabolomics",

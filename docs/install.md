@@ -2,10 +2,10 @@
 
 Each msentity-similarity release depends on one msentity release: CMake fetches
 its tag and every language package requires that version. The examples use
-msentity-similarity 2.1.0, the latest release when this page was written.
-To use another version, replace the msentity-similarity version `2.1.0`.
+msentity-similarity 2.1.1, the latest release when this page was written.
+To use another version, replace the msentity-similarity version `2.1.1`.
 The msentity release it depends on is named in its release notes and in
-`CMakeLists.txt` (`GIT_TAG`); for these examples, msentity 1.2.3.
+`CMakeLists.txt` (`GIT_TAG`); for these examples, msentity 1.2.4.
 
 ## C
 
@@ -31,7 +31,7 @@ compatible released `msentity` automatically:
 include(FetchContent)
 FetchContent_Declare(msentity_similarity
   GIT_REPOSITORY https://github.com/MotohiroOGAWA/msentity-similarity.git
-  GIT_TAG v2.1.0)  # msentity-similarity release
+  GIT_TAG v2.1.1)  # msentity-similarity release
 FetchContent_MakeAvailable(msentity_similarity)
 
 target_link_libraries(app PRIVATE msentity::similarity)
@@ -52,7 +52,7 @@ pip install msentity-similarity
 pip install -U msentity-similarity   # upgrade to the latest release
 ```
 
-To install a particular release, give its version, e.g. `pip install msentity-similarity==2.1.0`.
+To install a particular release, give its version, e.g. `pip install msentity-similarity==2.1.1`.
 Install msentity through msentity-similarity: each msentity-similarity release requires one msentity release, and pip switches msentity to it.
 
 PyPI has msentity-similarity 2.1.0 and later. Earlier releases are installed from the GitHub Release pages of msentity-similarity and of the msentity release they depend on, both given as `--find-links`. <!-- fixed -->
@@ -76,9 +76,9 @@ the same for the dataset API:
 ```console
 mkdir -p lib
 curl -L -o lib/msentity.jar \
-  https://github.com/MotohiroOGAWA/msentity/releases/download/v1.2.3/msentity-1.2.3.jar
+  https://github.com/MotohiroOGAWA/msentity/releases/download/v1.2.4/msentity-1.2.4.jar
 curl -L -o lib/msentity-similarity.jar \
-  https://github.com/MotohiroOGAWA/msentity-similarity/releases/download/v2.1.0/msentity-similarity-2.1.0.jar
+  https://github.com/MotohiroOGAWA/msentity-similarity/releases/download/v2.1.1/msentity-similarity-2.1.1.jar
 java --enable-native-access=ALL-UNNAMED -cp 'app.jar:lib/*' app.Main
 ```
 
@@ -89,11 +89,11 @@ then add that directory as the package source:
 
 ```console
 mkdir -p packages
-curl -L -o packages/MsEntity.1.2.3.nupkg \
-  https://github.com/MotohiroOGAWA/msentity/releases/download/v1.2.3/MsEntity.1.2.3.nupkg
-curl -L -o packages/MsEntity.Similarity.2.1.0.nupkg \
-  https://github.com/MotohiroOGAWA/msentity-similarity/releases/download/v2.1.0/MsEntity.Similarity.2.1.0.nupkg
-dotnet add package MsEntity.Similarity --version 2.1.0 --source ./packages
+curl -L -o packages/MsEntity.1.2.4.nupkg \
+  https://github.com/MotohiroOGAWA/msentity/releases/download/v1.2.4/MsEntity.1.2.4.nupkg
+curl -L -o packages/MsEntity.Similarity.2.1.1.nupkg \
+  https://github.com/MotohiroOGAWA/msentity-similarity/releases/download/v2.1.1/MsEntity.Similarity.2.1.1.nupkg
+dotnet add package MsEntity.Similarity --version 2.1.1 --source ./packages
 ```
 
 ## Building and testing from source
